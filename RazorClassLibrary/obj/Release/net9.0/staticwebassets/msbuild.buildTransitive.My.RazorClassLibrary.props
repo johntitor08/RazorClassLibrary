@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\My.RazorClassLibrary.props" />
+</Project>

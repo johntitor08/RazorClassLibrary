@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\johnt\\RazorClassLibrary\\obj\\Release\\net9.0\\scopedcss\\projectbundle\\My.RazorClassLibrary.bundle.scp.css",
+      "PackagePath": "staticwebassets\\My.RazorClassLibrary.4ki5rif8rz.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\johnt\\RazorClassLibrary\\wwwroot\\background.png",
+      "PackagePath": "staticwebassets\\background.png"
+    },
+    {
+      "Id": "C:\\Users\\johnt\\RazorClassLibrary\\wwwroot\\exampleJsInterop.js",
+      "PackagePath": "staticwebassets\\exampleJsInterop.js"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.My.RazorClassLibrary.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.My.RazorClassLibrary.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.build.My.RazorClassLibrary.props",
+      "PackagePath": "build\\My.RazorClassLibrary.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.My.RazorClassLibrary.props",
+      "PackagePath": "buildMultiTargeting\\My.RazorClassLibrary.props"
+    },
+    {
+      "Id": "obj\\Release\\net9.0\\staticwebassets\\msbuild.buildTransitive.My.RazorClassLibrary.props",
+      "PackagePath": "buildTransitive\\My.RazorClassLibrary.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

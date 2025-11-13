@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MyBlazorApp/1.0.0": {
+        "dependencies": {
+          "My.RazorClassLibrary": "0.1.0"
+        },
+        "runtime": {
+          "MyBlazorApp.dll": {}
+        }
+      },
+      "My.RazorClassLibrary/0.1.0": {
+        "runtime": {
+          "lib/net9.0/RazorClassLibrary.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyBlazorApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "My.RazorClassLibrary/0.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PavDGujTDArRizpI+lnq38xPgAqO0cY2l6XVK3WJw1zyZ+CJs2teb4SiEllNjfXOzedPZOXoctMlANdzIGeyNQ==",
+      "path": "my.razorclasslibrary/0.1.0",
+      "hashPath": "my.razorclasslibrary.0.1.0.nupkg.sha512"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>My.FirstClassLibrary</id>
+    <version>0.1.0</version>
+    <authors>John Titor</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <description>This is a Razor component library with a cool modal window component.</description>
+    <tags>blazor razor components modal</tags>
+    <repository type="git" url="https://github.com/johntitor08/My.FirstClassLibrary" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+    </dependencies>
+    <contentFiles>
+      <files include="any/net10.0/appsettings.Development.json" buildAction="Content" />
+      <files include="any/net10.0/appsettings.json" buildAction="Content" />
+      <files include="any/net10.0/Properties/launchSettings.json" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\johnt\MyBlazorApp\bin\Release\net10.0\MyBlazorApp.dll" target="lib\net10.0\MyBlazorApp.dll" />
+    <file src="C:\Users\johnt\MyBlazorApp\appsettings.Development.json" target="content\appsettings.Development.json" />
+    <file src="C:\Users\johnt\MyBlazorApp\appsettings.Development.json" target="contentFiles\any\net10.0\appsettings.Development.json" />
+    <file src="C:\Users\johnt\MyBlazorApp\appsettings.json" target="content\appsettings.json" />
+    <file src="C:\Users\johnt\MyBlazorApp\appsettings.json" target="contentFiles\any\net10.0\appsettings.json" />
+    <file src="C:\Users\johnt\MyBlazorApp\Properties\launchSettings.json" target="content\Properties\launchSettings.json" />
+    <file src="C:\Users\johnt\MyBlazorApp\Properties\launchSettings.json" target="contentFiles\any\net10.0\Properties\launchSettings.json" />
+    <file src="C:\Users\johnt\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.0\_framework\blazor.server.js" target="staticwebassets\_framework\blazor.server.js" />
+    <file src="C:\Users\johnt\.nuget\packages\microsoft.aspnetcore.app.internal.assets\10.0.0\_framework\blazor.web.js" target="staticwebassets\_framework\blazor.web.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\Components\Layout\ReconnectModal.razor.js" target="staticwebassets\Components\Layout\ReconnectModal.razor.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\obj\Release\net10.0\scopedcss\bundle\My.FirstClassLibrary.styles.css" target="staticwebassets\My.FirstClassLibrary.styles.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\app.css" target="staticwebassets\app.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\favicon.png" target="staticwebassets\favicon.png" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.rtl.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.rtl.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.rtl.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.rtl.min.css" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map" target="staticwebassets\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.bundle.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.bundle.js.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.bundle.min.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.esm.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.esm.js.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.esm.min.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.esm.min.js.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.js" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.js.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.min.js" />
+    <file src="C:\Users\johnt\MyBlazorApp\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map" target="staticwebassets\lib\bootstrap\dist\js\bootstrap.min.js.map" />
+    <file src="C:\Users\johnt\MyBlazorApp\obj\Release\net10.0\staticwebassets\msbuild.My.FirstClassLibrary.Microsoft.AspNetCore.StaticWebAssetEndpoints.props" target="build\Microsoft.AspNetCore.StaticWebAssetEndpoints.props" />
+    <file src="C:\Users\johnt\MyBlazorApp\obj\Release\net10.0\staticwebassets\msbuild.My.FirstClassLibrary.Microsoft.AspNetCore.StaticWebAssets.props" target="build\Microsoft.AspNetCore.StaticWebAssets.props" />
+    <file src="C:\Users\johnt\MyBlazorApp\obj\Release\net10.0\staticwebassets\msbuild.build.My.FirstClassLibrary.props" target="build\My.FirstClassLibrary.props" />
+    <file src="C:\Users\johnt\MyBlazorApp\obj\Release\net10.0\staticwebassets\msbuild.buildMultiTargeting.My.FirstClassLibrary.props" target="buildMultiTargeting\My.FirstClassLibrary.props" />
+    <file src="C:\Users\johnt\MyBlazorApp\obj\Release\net10.0\staticwebassets\msbuild.buildTransitive.My.FirstClassLibrary.props" target="buildTransitive\My.FirstClassLibrary.props" />
+  </files>
+</package>
